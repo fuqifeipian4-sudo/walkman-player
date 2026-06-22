@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8"/>
+  <title>Walkman Controller</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <div id="walkman-player">
+    <button id="btn-prev">
+      <img src="prev-button.png" alt="Previous Track" draggable="false"/>
+    </button>
+    
+    <button id="btn-next">
+      <img src="next-button.png" alt="Next Track" draggable="false"/>
+    </button>
+
+    <img src="body.png" id="chassis" draggable="false"/>
+
+    <button id="btn-play">
+      <img src="play-button.png" alt="Play/Pause" draggable="false"/>
+    </button>
+
+    <div id="screen-display">
+      <div id="track-info">Connecting...</div>
+    </div>
+  </div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>
